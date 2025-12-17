@@ -15,6 +15,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "CloudSweeper - Clean Your Cloud Accounts",
   description: "Effortlessly manage and clean up your cloud accounts across Gmail, Microsoft, and IMAP services with our intelligent duplicate detection tools.",
+
+  other: {
+    "google-site-verification": "nOTayjbU5inykSQHxEOk45zqD6lUEBW9tF-zOczhUqw",
+  },
 };
 
 export default function RootLayout({
